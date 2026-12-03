@@ -1,0 +1,30 @@
+﻿部品値・製品名,数量,記号,シンボル
+6 x AA alkaline / nominal 9 V,1,BT1,Battery6AA
+3 A DC + holder,1,F1,Fuse_H
+MAIN / >=3 A DC,1,SW1,SW_H
+D36V50F5,1,U4,D36V50F5
+100uF / 25V,1,C1,CP_V
+1000uF / 10V,1,C2,CP_V
+Pico2W,1,U1,Pico2W
+OPEN: USB / FIT: battery,1,JP1,JP_V
+1N5822,1,D1,Schottky_V
+3V3,1,TP3,TP
+DRV8874_Carrier,2,"U2, U3",DRV8874_Carrier
+#3202 / 12V HP / no encoder,2,"M1, M2",Pololu3202
+100n,3,"C3, C4, C7",C_V
+10k,2,"R1, R2",R_V
+470uF / 25V,2,"C5, C6",CP_V
+100k,2,"R3, R6",R_V
+1k,3,"R4, R5, R7",R_H
+LED / GP7,1,D2,LED_V
+SN74HCT245N,1,U5,SN74HCT245N
+10uF / 10V,1,C8,CP_V
+IRLZ44NPBF / G-D-S,1,Q1,IRLZ44N
+330k G-S,1,R8,R_V
+HEAT ARM / >=5A DC,1,SW2,SW_V
+NiCr: MEASURE cold R,1,RH1,NiCr_Heater
+VBAT,1,TP1,TP
+5V,1,TP2,TP
+GATE,1,TP4,TP
+DRAIN,1,TP5,TP
+GND,1,TP6,TP
