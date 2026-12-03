@@ -1,0 +1,14 @@
+﻿GPIO,Physical pin,Connection,Function
+GP2,4,U3 EN/IN1,PWM left
+GP3,5,U3 PH/IN2,DIR left
+GP4,6,U4 EN/IN1,PWM right
+GP5,7,U4 PH/IN2,DIR right
+GP6,9,U3/U4 SLEEP,driver enable
+GP7,10,U5 pin5,dummy ON/OFF
+GP8,11,U5 pin2,servo pulses
+GP9,12,U3 FAULT,fault left
+GP10,14,U4 FAULT,fault right
+GP11,15,SW5,test LOW
+RUN,30,SW4,reset LOW
+3V3 OUT,36,pullups,3.3V output
+VSYS,39,D1 cathode,Pico power
