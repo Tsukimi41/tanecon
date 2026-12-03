@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-03",
+  "arduino_core": "Arduino-Pico 6.4.0",
+  "fqbn": "rp2040:rp2040:rpipico2w",
+  "compiler_warnings": 0,
+  "sketches": [
+    {
+      "sketch": "archive/firmware/all_together/BBM_AllTogether/BBM_AllTogether.ino",
+      "returncode": 0,
+      "output": "Sketch uses 315308 bytes (7%) of program storage space. Maximum is 4186112 bytes.\nGlobal variables use 70628 bytes (13%) of dynamic memory, leaving 453660 bytes for local variables. Maximum is 524288 bytes.\n"
+    },
+    {
+      "sketch": "archive/firmware/servo_custom/BBM_Custom_Control/BBM_Custom_Control.ino",
+      "returncode": 0,
+      "output": "Sketch uses 320316 bytes (7%) of program storage space. Maximum is 4186112 bytes.\nGlobal variables use 74944 bytes (14%) of dynamic memory, leaving 449344 bytes for local variables. Maximum is 524288 bytes.\n"
+    },
+    {
+      "sketch": "archive/firmware/user_snapshot/BBM_Rev4_UserSnapshot/BBM_Rev4_UserSnapshot.ino",
+      "returncode": 0,
+      "output": "Sketch uses 318296 bytes (7%) of program storage space. Maximum is 4186112 bytes.\nGlobal variables use 74820 bytes (14%) of dynamic memory, leaving 449468 bytes for local variables. Maximum is 524288 bytes.\n"
+    },
+    {
+      "sketch": "firmware/BBM_Rev4_Control/BBM_Rev4_Control.ino",
+      "returncode": 0,
+      "output": "Sketch uses 318296 bytes (7%) of program storage space. Maximum is 4186112 bytes.\nGlobal variables use 74820 bytes (14%) of dynamic memory, leaving 449468 bytes for local variables. Maximum is 524288 bytes.\n"
+    }
+  ],
+  "kicad_schematics": [
+    {
+      "schematic": "archive/hardware/5v_usb/BBM_5V_USB.kicad_sch",
+      "erc_returncode": 0,
+      "netlist_returncode": 0,
+      "violations": [],
+      "same_nets": true
+    },
+    {
+      "schematic": "archive/hardware/integrated/BBM_Integrated.kicad_sch",
+      "erc_returncode": 0,
+      "netlist_returncode": 0,
+      "violations": [],
+      "same_nets": true
+    },
+    {
+      "schematic": "archive/hardware/stock_only/BBM_Stock_Only.kicad_sch",
+      "erc_returncode": 0,
+      "netlist_returncode": 0,
+      "violations": [],
+      "same_nets": true
+    },
+    {
+      "schematic": "hardware/rev4_1/BBM_Pololu_6AA_Heater.kicad_sch",
+      "erc_returncode": 0,
+      "netlist_returncode": 0,
+      "violations": [],
+      "same_nets": true
+    }
+  ],
+  "host_tests": {
+    "rev4_scenarios": 35,
+    "servo_scenarios_per_mode": 23,
+    "servo_modes": 2
+  },
+  "hardware_motor_issue_resolved": false,
+  "unavailable_originals": [
+    {
+      "name": "CanSat_BBM_Pico2W_Wiring.pdf",
+      "expected_bytes": 1079389,
+      "reason": "原本取得エラー。本文やPDFを推測で再生成していない。"
+    },
+    {
+      "name": "CanSat_Power_and_Control_Schematic.pdf",
+      "expected_bytes": 42261,
+      "reason": "原本取得エラー。本文やPDFを推測で再生成していない。"
+    },
+    {
+      "name": "CanSat_Breadboard_Wiring_Shopping.pdf",
+      "expected_bytes": 46130,
+      "reason": "原本取得エラー。本文やPDFを推測で再生成していない。"
+    },
+    {
+      "name": "CanSat 2027 Power Lab.txt",
+      "expected_bytes": 5232,
+      "reason": "原本取得エラー。本文やPDFを推測で再生成していない。"
+    },
+    {
+      "name": "CanSat2027_Power_Verification.xlsx",
+      "expected_bytes": 20891,
+      "reason": "原本取得エラー。本文やPDFを推測で再生成していない。"
+    }
+  ]
+}
