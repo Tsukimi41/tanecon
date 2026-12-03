@@ -1,0 +1,36 @@
+PASS startup off, safe default selection, hardware watchdog configured
+PASS settings and arming alone never actuate
+PASS all 15 nonempty target combinations
+PASS all eight heater masks rejected atomically without arm
+PASS default run excludes heater and explicit run does not change selection
+PASS registered arbitrary combination and commas
+PASS 100 percent is constant high, signed direction and inversion
+PASS intermediate motor PWM and zero percent
+PASS independent heater, motor and LED deadlines
+PASS heater deadline min and max, global time rejects overflow atomically
+PASS arm is one-use and cannot be refreshed during a run
+PASS arm expires at ten seconds
+PASS arm before expiry authorizes the queued run once
+PASS settings after arm require rearming
+PASS non-heater accepted run also clears arm
+PASS disabled heater rejects whole combined run
+PASS heater off immediately stops heater and preserves other outputs
+PASS disarm and selective off clear heater but preserve motors
+PASS selective off during coast and wake cancels heater before high
+PASS off only one motor keeps shared driver enabled for the other
+PASS busy configuration and run never extend the deadline
+PASS one second heater rest cannot be bypassed by reset or repeated stop
+PASS all-stop commands clear every output and permission
+PASS bang stops without newline and discards remainder
+PASS bang works during overlong or malformed input
+PASS USB disconnect in idle-armed, coast, wake and run
+PASS disconnect clears partial command
+PASS malformed targets, out-of-range and integer overflow do not mutate settings
+PASS CRLF and backspace
+PASS reverse changes motor signs, heater remains simple on/off
+PASS millis rollover across arm, coast, deadline and rest
+PASS log backpressure never blocks heater deadline
+PASS independent heater cap still applies if a run duration is corrupted
+PASS servo commands rejected and GP8 left untouched
+PASS reset restores defaults but never starts
+PASS: 35 scenarios; all 15 combinations and 8 unarmed-heater masks checked.

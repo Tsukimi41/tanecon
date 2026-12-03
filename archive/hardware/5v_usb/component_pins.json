@@ -1,0 +1,562 @@
+[
+  {
+    "ref": "BT1",
+    "value": "6 x AA / 9 V nominal",
+    "symbol": "Battery6AA",
+    "pins": {
+      "+": [
+        18,
+        27
+      ],
+      "-": [
+        18,
+        39
+      ]
+    },
+    "description": "Six 1.5 V alkaline AA cells in SERIES. Nominal 9 V. Only connect to regulator input."
+  },
+  {
+    "ref": "F1",
+    "value": "3 A DC fuse + holder",
+    "symbol": "Fuse_H",
+    "pins": {
+      "1": [
+        39,
+        25
+      ],
+      "2": [
+        47,
+        25
+      ]
+    },
+    "description": "Inline DC fuse"
+  },
+  {
+    "ref": "U4",
+    "value": "D36V50F5",
+    "symbol": "D36V50F5",
+    "pins": {
+      "VIN": [
+        72,
+        29
+      ],
+      "VOUT": [
+        128,
+        29
+      ],
+      "GND": [
+        100,
+        55
+      ],
+      "EN": [
+        72,
+        43
+      ],
+      "VRP": [
+        128,
+        36
+      ],
+      "PG": [
+        128,
+        43
+      ]
+    },
+    "description": "Pololu #4091 D36V50F5 fixed 5 V. Labels are pad names, NOT physical pin numbers. Duplicated power pads share the same net. EN open = enabled; PG and VRP unused."
+  },
+  {
+    "ref": "#FLG01",
+    "value": "PWR_FLAG",
+    "symbol": "PWR_FLAG",
+    "pins": {
+      "1": [
+        65,
+        29
+      ]
+    },
+    "description": "ERC power-source flag"
+  },
+  {
+    "ref": "U1",
+    "value": "Pico2W",
+    "symbol": "Pico2W",
+    "pins": {
+      "1": [
+        30,
+        80
+      ],
+      "2": [
+        30,
+        85
+      ],
+      "3": [
+        45,
+        205
+      ],
+      "4": [
+        100,
+        84
+      ],
+      "5": [
+        100,
+        90
+      ],
+      "6": [
+        100,
+        154
+      ],
+      "7": [
+        100,
+        160
+      ],
+      "8": [
+        50,
+        205
+      ],
+      "9": [
+        100,
+        112
+      ],
+      "10": [
+        100,
+        198
+      ],
+      "11": [
+        100,
+        140
+      ],
+      "12": [
+        30,
+        90
+      ],
+      "13": [
+        55,
+        205
+      ],
+      "14": [
+        30,
+        95
+      ],
+      "15": [
+        30,
+        100
+      ],
+      "16": [
+        30,
+        105
+      ],
+      "17": [
+        30,
+        110
+      ],
+      "18": [
+        60,
+        205
+      ],
+      "19": [
+        30,
+        115
+      ],
+      "20": [
+        30,
+        120
+      ],
+      "21": [
+        30,
+        125
+      ],
+      "22": [
+        30,
+        130
+      ],
+      "23": [
+        65,
+        205
+      ],
+      "24": [
+        30,
+        135
+      ],
+      "25": [
+        30,
+        140
+      ],
+      "26": [
+        30,
+        145
+      ],
+      "27": [
+        30,
+        150
+      ],
+      "28": [
+        70,
+        205
+      ],
+      "29": [
+        30,
+        155
+      ],
+      "30": [
+        30,
+        160
+      ],
+      "31": [
+        30,
+        165
+      ],
+      "32": [
+        30,
+        170
+      ],
+      "33": [
+        75,
+        205
+      ],
+      "34": [
+        30,
+        175
+      ],
+      "35": [
+        30,
+        180
+      ],
+      "36": [
+        30,
+        185
+      ],
+      "37": [
+        30,
+        190
+      ],
+      "38": [
+        80,
+        205
+      ],
+      "39": [
+        30,
+        195
+      ],
+      "40": [
+        30,
+        200
+      ]
+    },
+    "description": "USB-powered Pico 2 W. Prebuilt module contains its internal USB power circuit. Do not connect battery to VBUS or VSYS."
+  },
+  {
+    "ref": "U2",
+    "value": "DRV8874_Carrier",
+    "symbol": "DRV8874_Carrier",
+    "pins": {
+      "VIN": [
+        185,
+        68
+      ],
+      "GND": [
+        185,
+        135
+      ],
+      "EN": [
+        155,
+        84
+      ],
+      "PH": [
+        155,
+        90
+      ],
+      "SLEEP": [
+        155,
+        112
+      ],
+      "PMODE": [
+        155,
+        118
+      ],
+      "VREF": [
+        155,
+        124
+      ],
+      "OUT1": [
+        215,
+        84
+      ],
+      "OUT2": [
+        215,
+        96
+      ],
+      "FAULT": [
+        215,
+        112
+      ],
+      "CS": [
+        215,
+        124
+      ],
+      "VM": [
+        215,
+        74
+      ],
+      "IMODE": [
+        215,
+        120
+      ]
+    },
+    "description": "Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+  },
+  {
+    "ref": "M1",
+    "value": "FM90 (2 wires)",
+    "symbol": "FM90",
+    "pins": {
+      "1": [
+        270,
+        84
+      ],
+      "2": [
+        270,
+        96
+      ]
+    },
+    "description": "FEETECH FM90 two-wire brushed DC gearmotor"
+  },
+  {
+    "ref": "C1",
+    "value": "100n (optional)",
+    "symbol": "C_V",
+    "pins": {
+      "1": [
+        245,
+        84
+      ],
+      "2": [
+        245,
+        96
+      ]
+    },
+    "description": "Ceramic nonpolar capacitor"
+  },
+  {
+    "ref": "U3",
+    "value": "DRV8874_Carrier",
+    "symbol": "DRV8874_Carrier",
+    "pins": {
+      "VIN": [
+        185,
+        138
+      ],
+      "GND": [
+        185,
+        205
+      ],
+      "EN": [
+        155,
+        154
+      ],
+      "PH": [
+        155,
+        160
+      ],
+      "SLEEP": [
+        155,
+        182
+      ],
+      "PMODE": [
+        155,
+        188
+      ],
+      "VREF": [
+        155,
+        194
+      ],
+      "OUT1": [
+        215,
+        154
+      ],
+      "OUT2": [
+        215,
+        166
+      ],
+      "FAULT": [
+        215,
+        182
+      ],
+      "CS": [
+        215,
+        194
+      ],
+      "VM": [
+        215,
+        144
+      ],
+      "IMODE": [
+        215,
+        190
+      ]
+    },
+    "description": "Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+  },
+  {
+    "ref": "M2",
+    "value": "FM90 (2 wires)",
+    "symbol": "FM90",
+    "pins": {
+      "1": [
+        270,
+        154
+      ],
+      "2": [
+        270,
+        166
+      ]
+    },
+    "description": "FEETECH FM90 two-wire brushed DC gearmotor"
+  },
+  {
+    "ref": "C2",
+    "value": "100n (optional)",
+    "symbol": "C_V",
+    "pins": {
+      "1": [
+        245,
+        154
+      ],
+      "2": [
+        245,
+        166
+      ]
+    },
+    "description": "Ceramic nonpolar capacitor"
+  },
+  {
+    "ref": "R3",
+    "value": "100k",
+    "symbol": "R_V",
+    "pins": {
+      "1": [
+        112,
+        117
+      ],
+      "2": [
+        112,
+        125
+      ]
+    },
+    "description": "Resistor, vertical"
+  },
+  {
+    "ref": "C3",
+    "value": "100uF / >=10V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        260,
+        101
+      ],
+      "2": [
+        260,
+        113
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "C4",
+    "value": "100uF / >=10V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        250,
+        177
+      ],
+      "2": [
+        250,
+        189
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "A1",
+    "value": "FS90_SERVO",
+    "symbol": "FS90_SERVO",
+    "pins": {
+      "3": [
+        270,
+        124
+      ],
+      "2": [
+        270,
+        130
+      ],
+      "1": [
+        270,
+        136
+      ]
+    },
+    "description": "FS90R preferred: documented 3.3 V signal compatibility. FS90 uses same wiring but check signal acceptance."
+  },
+  {
+    "ref": "R4",
+    "value": "1k",
+    "symbol": "R_H",
+    "pins": {
+      "1": [
+        236,
+        140
+      ],
+      "2": [
+        244,
+        140
+      ]
+    },
+    "description": "Resistor, horizontal"
+  },
+  {
+    "ref": "C5",
+    "value": "100-470uF / >=10V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        310,
+        149
+      ],
+      "2": [
+        310,
+        161
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "R5",
+    "value": "1k",
+    "symbol": "R_H",
+    "pins": {
+      "1": [
+        261,
+        207
+      ],
+      "2": [
+        269,
+        207
+      ]
+    },
+    "description": "Resistor, horizontal"
+  },
+  {
+    "ref": "D1",
+    "value": "LED",
+    "symbol": "LED_H",
+    "pins": {
+      "2": [
+        276,
+        207
+      ],
+      "1": [
+        284,
+        207
+      ]
+    },
+    "description": "Indicator only. No heater current is tested."
+  }
+]

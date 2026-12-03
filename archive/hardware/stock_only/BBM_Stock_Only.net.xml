@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/41715fd39751/BBM_Stock_Only/BBM_Stock_Only.kicad_sch</source>
+    <date>2026-11-26T22:06:18+0900</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>BBM STOCK ONLY - 3AA / USB / NO DC-DC</title>
+        <company>CanSat BBM - module-level, one sheet</company>
+        <rev>2.0-stock</rev>
+        <date>2026-11-26</date>
+        <source>BBM_Stock_Only.kicad_sch</source>
+        <comment number="1" value="3AA low-voltage experiment / no real heater"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>FS90_SERVO</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="FS90_SERVO" description="FS90R preferred: documented 3.3 V signal compatibility. FS90 uses same wiring but check signal acceptance."/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ce2b6f4-c63e-49b7-890c-ff925992592f</tstamps>
+    </comp>
+    <comp ref="BT1">
+      <value>3 x AA alkaline in SERIES</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="Battery3AA" description="Three 1.5 V alkaline AA cells in SERIES. Nominal 4.5 V, unregulated."/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a44e5c99-e40c-4331-bfd7-b47d9789f1ca</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>100n (optional)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="C_V" description="Ceramic nonpolar capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d927ef0-438c-4986-9f08-dc33ce317252</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100n (optional)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="C_V" description="Ceramic nonpolar capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94ff6b98-6d2b-4e0c-aec5-913bcd2c4605</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>100uF / &gt;=10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="CP_V" description="Polarized capacitor: top positive"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4b5aa25-ebf1-4219-8efa-c8192e108e8a</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100uF / &gt;=10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="CP_V" description="Polarized capacitor: top positive"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46b01790-452c-4471-adb6-532db960f3bb</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100-470uF / &gt;=10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="CP_V" description="Polarized capacitor: top positive"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee8e4bcd-d49b-402e-92b3-f62365e20e6d</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="LED_H" description="Indicator only. No heater current is tested."/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8691fa03-6884-456d-81cb-58721375b983</tstamps>
+    </comp>
+    <comp ref="M1">
+      <value>FM90 (2 wires)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="FM90" description="FEETECH FM90 two-wire brushed DC gearmotor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a5f67f5-dac0-4995-b8a5-417cddf60977</tstamps>
+    </comp>
+    <comp ref="M2">
+      <value>FM90 (2 wires)</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="FM90" description="FEETECH FM90 two-wire brushed DC gearmotor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>914ce421-3432-4339-b94e-6858d978b96a</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>4k7</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="R_H" description="Resistor, horizontal"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6b782a5-0a9f-4fe3-bc2d-31cc538fd110</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>4k7</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="R_H" description="Resistor, horizontal"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ff674dfa-40c0-4af6-a980-e1b3fa1f237b</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="R_V" description="Resistor, vertical"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d7057b9-bffd-477c-8706-d8ac607e01f7</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="R_H" description="Resistor, horizontal"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eeb65d38-4f5a-41ea-85f3-19af8f56aedf</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>1k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="R_H" description="Resistor, horizontal"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c665412d-18e6-4a3a-9b27-a059b9182eef</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>Pico2W</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="Pico2W" description="USB-powered Pico 2 W. Prebuilt module contains its internal USB power circuit. Do not connect battery to VBUS or VSYS."/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab9b9e58-6a14-43d6-bdc4-ced281971462</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>DRV8874_Carrier</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="DRV8874_Carrier" description="Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f75278e-b018-4dd9-b622-6825f630999a</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>DRV8874_Carrier</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BBM" part="DRV8874_Carrier" description="Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="BBM_Stock_Only.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c20430f4-5b04-4a3e-b04b-051b1e109f26</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BBM" part="Battery3AA">
+      <description>Three 1.5 V alkaline AA cells in SERIES. Nominal 4.5 V, unregulated.</description>
+      <fields>
+        <field name="Reference">BT</field>
+        <field name="Value">Battery3AA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Three 1.5 V alkaline AA cells in SERIES. Nominal 4.5 V, unregulated.</field>
+      </fields>
+      <pins>
+        <pin num="+" name="+" type="power_out"/>
+        <pin num="-" name="-" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="CP_V">
+      <description>Polarized capacitor: top positive</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor: top positive</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="C_V">
+      <description>Ceramic nonpolar capacitor</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic nonpolar capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="DRV8874_Carrier">
+      <description>Pololu carrier, not bare TI IC. Pin numbers are carrier pad names.</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DRV8874_Carrier</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Pololu carrier, not bare TI IC. Pin numbers are carrier pad names.</field>
+      </fields>
+      <pins>
+        <pin num="CS" name="CS" type="output"/>
+        <pin num="EN" name="EN/IN1_PWM" type="input"/>
+        <pin num="FAULT" name="nFAULT" type="open_collector"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="IMODE" name="IMODE" type="passive"/>
+        <pin num="OUT1" name="OUT1" type="power_out"/>
+        <pin num="OUT2" name="OUT2" type="power_out"/>
+        <pin num="PH" name="PH/IN2_DIR" type="input"/>
+        <pin num="PMODE" name="PMODE" type="input"/>
+        <pin num="SLEEP" name="SLEEP" type="input"/>
+        <pin num="VIN" name="VIN" type="power_in"/>
+        <pin num="VM" name="VM" type="power_out"/>
+        <pin num="VREF" name="VREF" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="FM90">
+      <description>FEETECH FM90 two-wire brushed DC gearmotor</description>
+      <fields>
+        <field name="Reference">M</field>
+        <field name="Value">FM90</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">FEETECH FM90 two-wire brushed DC gearmotor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="RED" type="passive"/>
+        <pin num="2" name="BLACK" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="FS90_SERVO">
+      <description>FS90R preferred: documented 3.3 V signal compatibility. FS90 uses same wiring but check signal acceptance.</description>
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">FS90_SERVO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">FS90R preferred: documented 3.3 V signal compatibility. FS90 uses same wiring but check signal acceptance.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="BROWN_GND" type="power_in"/>
+        <pin num="2" name="RED_+VBAT" type="power_in"/>
+        <pin num="3" name="SIGNAL" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="LED_H">
+      <description>Indicator only. No heater current is tested.</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Indicator only. No heater current is tested.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="Pico2W">
+      <description>USB-powered Pico 2 W. Prebuilt module contains its internal USB power circuit. Do not connect battery to VBUS or VSYS.</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Pico2W</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">USB-powered Pico 2 W. Prebuilt module contains its internal USB power circuit. Do not connect battery to VBUS or VSYS.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GP0" type="passive"/>
+        <pin num="2" name="GP1" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="GP2" type="output"/>
+        <pin num="5" name="GP3" type="output"/>
+        <pin num="6" name="GP4" type="output"/>
+        <pin num="7" name="GP5" type="output"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="GP6" type="output"/>
+        <pin num="10" name="GP7" type="output"/>
+        <pin num="11" name="GP8" type="output"/>
+        <pin num="12" name="GP9" type="passive"/>
+        <pin num="13" name="GND" type="power_in"/>
+        <pin num="14" name="GP10" type="passive"/>
+        <pin num="15" name="GP11" type="passive"/>
+        <pin num="16" name="GP12" type="passive"/>
+        <pin num="17" name="GP13" type="passive"/>
+        <pin num="18" name="GND" type="power_in"/>
+        <pin num="19" name="GP14" type="passive"/>
+        <pin num="20" name="GP15" type="passive"/>
+        <pin num="21" name="GP16" type="passive"/>
+        <pin num="22" name="GP17" type="passive"/>
+        <pin num="23" name="GND" type="power_in"/>
+        <pin num="24" name="GP18" type="passive"/>
+        <pin num="25" name="GP19" type="passive"/>
+        <pin num="26" name="GP20" type="passive"/>
+        <pin num="27" name="GP21" type="passive"/>
+        <pin num="28" name="GND" type="power_in"/>
+        <pin num="29" name="GP22" type="passive"/>
+        <pin num="30" name="RUN" type="passive"/>
+        <pin num="31" name="GP26/ADC0" type="passive"/>
+        <pin num="32" name="GP27/ADC1" type="passive"/>
+        <pin num="33" name="AGND" type="power_in"/>
+        <pin num="34" name="GP28/ADC2" type="passive"/>
+        <pin num="35" name="ADC_VREF" type="passive"/>
+        <pin num="36" name="3V3_OUT" type="power_out"/>
+        <pin num="37" name="3V3_EN" type="passive"/>
+        <pin num="38" name="GND" type="power_in"/>
+        <pin num="39" name="VSYS" type="power_in"/>
+        <pin num="40" name="VBUS" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="R_H">
+      <description>Resistor, horizontal</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, horizontal</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BBM" part="R_V">
+      <description>Resistor, vertical</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, vertical</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BBM">
+      <uri>/workspace/scratch/41715fd39751/BBM_Stock_Only/BBM.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/DRV_ENABLE" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="GP6" pintype="output"/>
+      <node ref="U2" pin="SLEEP" pinfunction="SLEEP" pintype="input"/>
+      <node ref="U3" pin="SLEEP" pinfunction="SLEEP" pintype="input"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="A1" pin="1" pinfunction="BROWN_GND" pintype="power_in"/>
+      <node ref="BT1" pin="-" pinfunction="-" pintype="power_out"/>
+      <node ref="C3" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="18" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="23" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="28" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="33" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U1" pin="38" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="GND" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="PMODE" pinfunction="PMODE" pintype="input"/>
+      <node ref="U3" pin="GND" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="PMODE" pinfunction="PMODE" pintype="input"/>
+    </net>
+    <net code="3" name="/M1_DIR" class="Default">
+      <node ref="U1" pin="5" pinfunction="GP3" pintype="output"/>
+      <node ref="U2" pin="PH" pinfunction="PH/IN2_DIR" pintype="input"/>
+    </net>
+    <net code="4" name="/M1_PWM" class="Default">
+      <node ref="U1" pin="4" pinfunction="GP2" pintype="output"/>
+      <node ref="U2" pin="EN" pinfunction="EN/IN1_PWM" pintype="input"/>
+    </net>
+    <net code="5" name="/M2_DIR" class="Default">
+      <node ref="U1" pin="7" pinfunction="GP5" pintype="output"/>
+      <node ref="U3" pin="PH" pinfunction="PH/IN2_DIR" pintype="input"/>
+    </net>
+    <net code="6" name="/M2_PWM" class="Default">
+      <node ref="U1" pin="6" pinfunction="GP4" pintype="output"/>
+      <node ref="U3" pin="EN" pinfunction="EN/IN1_PWM" pintype="input"/>
+    </net>
+    <net code="7" name="/RELEASE_LED_CMD" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="GP7" pintype="output"/>
+    </net>
+    <net code="8" name="/SERVO_PULSE" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="GP8" pintype="output"/>
+    </net>
+    <net code="9" name="/VBAT_3AA_UNREG" class="Default">
+      <node ref="A1" pin="2" pinfunction="RED_+VBAT" pintype="power_in"/>
+      <node ref="BT1" pin="+" pinfunction="+" pintype="power_out"/>
+      <node ref="C3" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="U2" pin="VIN" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U3" pin="VIN" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="10" name="Net-(A1-SIGNAL)" class="Default">
+      <node ref="A1" pin="3" pinfunction="SIGNAL" pintype="input"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(M1-BLACK)" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="M1" pin="2" pinfunction="BLACK" pintype="passive"/>
+      <node ref="U2" pin="OUT2" pinfunction="OUT2" pintype="power_out"/>
+    </net>
+    <net code="13" name="Net-(M1-RED)" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="M1" pin="1" pinfunction="RED" pintype="passive"/>
+      <node ref="U2" pin="OUT1" pinfunction="OUT1" pintype="power_out"/>
+    </net>
+    <net code="14" name="Net-(M2-BLACK)" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="M2" pin="2" pinfunction="BLACK" pintype="passive"/>
+      <node ref="U3" pin="OUT2" pinfunction="OUT2" pintype="power_out"/>
+    </net>
+    <net code="15" name="Net-(M2-RED)" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="M2" pin="1" pinfunction="RED" pintype="passive"/>
+      <node ref="U3" pin="OUT1" pinfunction="OUT1" pintype="power_out"/>
+    </net>
+    <net code="16" name="Net-(R1-Pad2)" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="VREF" pinfunction="VREF" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(R2-Pad2)" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U3" pin="VREF" pinfunction="VREF" pintype="passive"/>
+    </net>
+    <net code="18" name="unconnected-(U1-3V3_EN-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="3V3_EN" pintype="passive+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(U1-3V3_OUT-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="3V3_OUT" pintype="power_out+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(U1-ADC_VREF-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="ADC_VREF" pintype="passive+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(U1-GP0-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="GP0" pintype="passive+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(U1-GP1-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="GP1" pintype="passive+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(U1-GP9-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="GP9" pintype="passive+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U1-GP10-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="GP10" pintype="passive+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(U1-GP11-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="GP11" pintype="passive+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(U1-GP12-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="GP12" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(U1-GP13-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="GP13" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(U1-GP14-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="GP14" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(U1-GP15-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="GP15" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(U1-GP16-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="GP16" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U1-GP17-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="GP17" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U1-GP18-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="GP18" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U1-GP19-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="GP19" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U1-GP20-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="GP20" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U1-GP21-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="GP21" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U1-GP22-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="GP22" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U1-GP26/ADC0-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="GP26/ADC0" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U1-GP27/ADC1-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="GP27/ADC1" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U1-GP28/ADC2-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="GP28/ADC2" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U1-RUN-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="RUN" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U1-VBUS-Pad40)" class="Default">
+      <node ref="U1" pin="40" pinfunction="VBUS" pintype="power_in+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U1-VSYS-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="VSYS" pintype="power_in+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U2-PadCS)" class="Default">
+      <node ref="U2" pin="CS" pinfunction="CS" pintype="output+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U2-PadIMODE)" class="Default">
+      <node ref="U2" pin="IMODE" pinfunction="IMODE" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U2-PadVM)" class="Default">
+      <node ref="U2" pin="VM" pinfunction="VM" pintype="power_out+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U2-nFAULT-PadFAULT)" class="Default">
+      <node ref="U2" pin="FAULT" pinfunction="nFAULT" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U3-PadCS)" class="Default">
+      <node ref="U3" pin="CS" pinfunction="CS" pintype="output+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U3-PadIMODE)" class="Default">
+      <node ref="U3" pin="IMODE" pinfunction="IMODE" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U3-PadVM)" class="Default">
+      <node ref="U3" pin="VM" pinfunction="VM" pintype="power_out+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U3-nFAULT-PadFAULT)" class="Default">
+      <node ref="U3" pin="FAULT" pinfunction="nFAULT" pintype="open_collector+no_connect"/>
+    </net>
+  </nets>
+</export>

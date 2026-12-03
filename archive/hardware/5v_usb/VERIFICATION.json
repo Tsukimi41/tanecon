@@ -1,0 +1,18 @@
+{
+  "revision": "3.1-VREF-OPEN",
+  "status": "PASS",
+  "kicad_version": "9.0.2",
+  "wired_nets_verified": 17,
+  "intentional_unused_pins": 38,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "raw_battery_isolated_from_actuator_positive_and_pico_power_pins": true,
+  "driver_pmode_grounded_and_shared_sleep_gpio6": true,
+  "gpio_map_compatible_with_original_stock_only_firmware": true,
+  "external_vref_resistors_removed_both_drivers": true,
+  "user_reported_motor_motion_with_fixed_inputs_and_no_external_vref_resistor": true,
+  "gpio_controlled_motor_motion_verified": false,
+  "hardware_tested": false,
+  "output_voltage_measured": false,
+  "simultaneous_motor_start_verified": false
+}

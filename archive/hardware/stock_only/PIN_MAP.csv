@@ -1,0 +1,9 @@
+﻿GPIO,Physical pin,Connection
+GP2,4,U2 EN/IN1
+GP3,5,U2 PH/IN2
+GP4,6,U3 EN/IN1
+GP5,7,U3 PH/IN2
+GP6,9,U2/U3 SLEEP
+GP7,10,R5 1k -> LED -> GND
+GP8,11,R4 1k -> servo SIGNAL
+GND,3,Common battery/driver/servo GND

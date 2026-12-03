@@ -1,0 +1,11 @@
+﻿GPIO,Pico physical pin,Connection,Meaning
+GP2,4,U2.EN,M1 PWM
+GP3,5,U2.PH,M1 direction
+GP4,6,U3.EN,M2 PWM
+GP5,7,U3.PH,M2 direction
+GP6,9,U2.SLEEP + U3.SLEEP,"Shared motor enable, LOW = sleep"
+GP7,10,R4 -> D2 LED,Indicator only
+GP8,11,NC,No servo
+GP9,12,R5 -> U5.A1(2) -> B1(18) -> R7 -> Q1.G,"Heater ON/OFF, HIGH = ON if SW2 closed"
+VSYS,39,D1 cathode,Optional external power through JP1
+VBUS,40,NC,USB connection is inside the Pico module

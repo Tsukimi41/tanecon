@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "BBM")(type "KiCad")(uri "${KIPRJMOD}/BBM.kicad_sym")(options "")(descr "Self-contained BBM modules and components")))
