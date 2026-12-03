@@ -1,0 +1,942 @@
+[
+  {
+    "ref": "BT1",
+    "value": "6 x AA alkaline / nominal 9 V",
+    "symbol": "Battery6AA",
+    "pins": {
+      "+": [
+        25,
+        29
+      ],
+      "-": [
+        25,
+        41
+      ]
+    },
+    "description": "Six alkaline AA cells in series, 9 V nominal. Pack positive is fused."
+  },
+  {
+    "ref": "F1",
+    "value": "3 A DC + holder",
+    "symbol": "Fuse_H",
+    "pins": {
+      "1": [
+        58,
+        29
+      ],
+      "2": [
+        66,
+        29
+      ]
+    },
+    "description": "Inline DC fuse"
+  },
+  {
+    "ref": "SW1",
+    "value": "MAIN / >=3 A DC",
+    "symbol": "SW_H",
+    "pins": {
+      "1": [
+        89,
+        29
+      ],
+      "2": [
+        97,
+        29
+      ]
+    },
+    "description": "SPST normally open"
+  },
+  {
+    "ref": "#FLG01",
+    "value": "PWR_FLAG",
+    "symbol": "PWR_FLAG",
+    "pins": {
+      "1": [
+        120,
+        40
+      ]
+    },
+    "description": "ERC power-source flag"
+  },
+  {
+    "ref": "U4",
+    "value": "D36V50F5",
+    "symbol": "D36V50F5",
+    "pins": {
+      "VIN": [
+        125,
+        57
+      ],
+      "VOUT": [
+        175,
+        57
+      ],
+      "GND": [
+        150,
+        78
+      ],
+      "EN": [
+        125,
+        68
+      ],
+      "PG": [
+        175,
+        68
+      ],
+      "VRP": [
+        175,
+        72
+      ]
+    },
+    "description": "Use labelled pads of the assembled #4091, not pin numbers. EN internally pulled up; PG and VRP unused."
+  },
+  {
+    "ref": "C1",
+    "value": "100uF / 25V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        112,
+        64
+      ],
+      "2": [
+        112,
+        76
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "C2",
+    "value": "1000uF / 10V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        195,
+        64
+      ],
+      "2": [
+        195,
+        76
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "U1",
+    "value": "Pico2W",
+    "symbol": "Pico2W",
+    "pins": {
+      "1": [
+        45,
+        126
+      ],
+      "2": [
+        45,
+        132
+      ],
+      "3": [
+        65,
+        280
+      ],
+      "4": [
+        115,
+        134
+      ],
+      "5": [
+        115,
+        140
+      ],
+      "6": [
+        115,
+        214
+      ],
+      "7": [
+        115,
+        220
+      ],
+      "8": [
+        70,
+        280
+      ],
+      "9": [
+        115,
+        162
+      ],
+      "10": [
+        115,
+        245
+      ],
+      "11": [
+        45,
+        138
+      ],
+      "12": [
+        115,
+        260
+      ],
+      "13": [
+        75,
+        280
+      ],
+      "14": [
+        45,
+        144
+      ],
+      "15": [
+        45,
+        150
+      ],
+      "16": [
+        45,
+        156
+      ],
+      "17": [
+        45,
+        162
+      ],
+      "18": [
+        80,
+        280
+      ],
+      "19": [
+        45,
+        168
+      ],
+      "20": [
+        45,
+        174
+      ],
+      "21": [
+        45,
+        180
+      ],
+      "22": [
+        45,
+        186
+      ],
+      "23": [
+        85,
+        280
+      ],
+      "24": [
+        45,
+        192
+      ],
+      "25": [
+        45,
+        198
+      ],
+      "26": [
+        45,
+        204
+      ],
+      "27": [
+        45,
+        210
+      ],
+      "28": [
+        90,
+        280
+      ],
+      "29": [
+        45,
+        216
+      ],
+      "30": [
+        45,
+        222
+      ],
+      "31": [
+        45,
+        228
+      ],
+      "32": [
+        45,
+        234
+      ],
+      "33": [
+        95,
+        280
+      ],
+      "34": [
+        45,
+        240
+      ],
+      "35": [
+        45,
+        246
+      ],
+      "36": [
+        95,
+        110
+      ],
+      "37": [
+        45,
+        252
+      ],
+      "38": [
+        100,
+        280
+      ],
+      "39": [
+        77,
+        110
+      ],
+      "40": [
+        45,
+        258
+      ]
+    },
+    "description": "Actual Pico 2 W 40-header-pin numbering. VBUS is externally unconnected. USB power circuit is inside the module."
+  },
+  {
+    "ref": "JP1",
+    "value": "OPEN: USB / FIT: battery",
+    "symbol": "JP_V",
+    "pins": {
+      "1": [
+        77,
+        88
+      ],
+      "2": [
+        77,
+        96
+      ]
+    },
+    "description": "Removable power jumper. OPEN by default; fit only for battery-powered Pico."
+  },
+  {
+    "ref": "D1",
+    "value": "1N5822",
+    "symbol": "Schottky_V",
+    "pins": {
+      "2": [
+        77,
+        99
+      ],
+      "1": [
+        77,
+        107
+      ]
+    },
+    "description": "Schottky diode: A top, K bottom"
+  },
+  {
+    "ref": "#FLG02",
+    "value": "PWR_FLAG",
+    "symbol": "PWR_FLAG",
+    "pins": {
+      "1": [
+        84,
+        102
+      ]
+    },
+    "description": "ERC power-source flag"
+  },
+  {
+    "ref": "TP3",
+    "value": "3V3",
+    "symbol": "TP",
+    "pins": {
+      "1": [
+        95,
+        104
+      ]
+    },
+    "description": "Measurement testpoint"
+  },
+  {
+    "ref": "U2",
+    "value": "DRV8874_Carrier",
+    "symbol": "DRV8874_Carrier",
+    "pins": {
+      "VIN": [
+        220,
+        118
+      ],
+      "GND": [
+        220,
+        185
+      ],
+      "EN": [
+        190,
+        134
+      ],
+      "PH": [
+        190,
+        140
+      ],
+      "SLEEP": [
+        190,
+        162
+      ],
+      "PMODE": [
+        190,
+        168
+      ],
+      "VREF": [
+        190,
+        174
+      ],
+      "OUT1": [
+        250,
+        134
+      ],
+      "OUT2": [
+        250,
+        146
+      ],
+      "FAULT": [
+        250,
+        162
+      ],
+      "CS": [
+        250,
+        174
+      ],
+      "VM": [
+        250,
+        124
+      ],
+      "IMODE": [
+        250,
+        170
+      ]
+    },
+    "description": "Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+  },
+  {
+    "ref": "M1",
+    "value": "#3202 / 12V HP / no encoder",
+    "symbol": "Pololu3202",
+    "pins": {
+      "1": [
+        280,
+        134
+      ],
+      "2": [
+        280,
+        146
+      ]
+    },
+    "description": "Pololu #3202, 9.68:1 25D HP 12 V, no encoder. This BBM supplies raw 6AA voltage, not regulated 12 V."
+  },
+  {
+    "ref": "C3",
+    "value": "100n",
+    "symbol": "C_V",
+    "pins": {
+      "1": [
+        265,
+        134
+      ],
+      "2": [
+        265,
+        146
+      ]
+    },
+    "description": "Ceramic nonpolar capacitor"
+  },
+  {
+    "ref": "R1",
+    "value": "10k",
+    "symbol": "R_V",
+    "pins": {
+      "1": [
+        135,
+        142
+      ],
+      "2": [
+        135,
+        150
+      ]
+    },
+    "description": "Resistor, vertical"
+  },
+  {
+    "ref": "C5",
+    "value": "470uF / 25V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        270,
+        104
+      ],
+      "2": [
+        270,
+        116
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "U3",
+    "value": "DRV8874_Carrier",
+    "symbol": "DRV8874_Carrier",
+    "pins": {
+      "VIN": [
+        220,
+        198
+      ],
+      "GND": [
+        220,
+        265
+      ],
+      "EN": [
+        190,
+        214
+      ],
+      "PH": [
+        190,
+        220
+      ],
+      "SLEEP": [
+        190,
+        242
+      ],
+      "PMODE": [
+        190,
+        248
+      ],
+      "VREF": [
+        190,
+        254
+      ],
+      "OUT1": [
+        250,
+        214
+      ],
+      "OUT2": [
+        250,
+        226
+      ],
+      "FAULT": [
+        250,
+        242
+      ],
+      "CS": [
+        250,
+        254
+      ],
+      "VM": [
+        250,
+        204
+      ],
+      "IMODE": [
+        250,
+        250
+      ]
+    },
+    "description": "Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+  },
+  {
+    "ref": "M2",
+    "value": "#3202 / 12V HP / no encoder",
+    "symbol": "Pololu3202",
+    "pins": {
+      "1": [
+        280,
+        214
+      ],
+      "2": [
+        280,
+        226
+      ]
+    },
+    "description": "Pololu #3202, 9.68:1 25D HP 12 V, no encoder. This BBM supplies raw 6AA voltage, not regulated 12 V."
+  },
+  {
+    "ref": "C4",
+    "value": "100n",
+    "symbol": "C_V",
+    "pins": {
+      "1": [
+        265,
+        214
+      ],
+      "2": [
+        265,
+        226
+      ]
+    },
+    "description": "Ceramic nonpolar capacitor"
+  },
+  {
+    "ref": "R2",
+    "value": "10k",
+    "symbol": "R_V",
+    "pins": {
+      "1": [
+        140,
+        222
+      ],
+      "2": [
+        140,
+        230
+      ]
+    },
+    "description": "Resistor, vertical"
+  },
+  {
+    "ref": "C6",
+    "value": "470uF / 25V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        280,
+        184
+      ],
+      "2": [
+        280,
+        196
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "R3",
+    "value": "100k",
+    "symbol": "R_V",
+    "pins": {
+      "1": [
+        150,
+        178
+      ],
+      "2": [
+        150,
+        186
+      ]
+    },
+    "description": "Resistor, vertical"
+  },
+  {
+    "ref": "R4",
+    "value": "1k",
+    "symbol": "R_H",
+    "pins": {
+      "1": [
+        118,
+        245
+      ],
+      "2": [
+        126,
+        245
+      ]
+    },
+    "description": "Resistor, horizontal"
+  },
+  {
+    "ref": "D2",
+    "value": "LED / GP7",
+    "symbol": "LED_V",
+    "pins": {
+      "2": [
+        126,
+        257
+      ],
+      "1": [
+        126,
+        265
+      ]
+    },
+    "description": "Red indicator LED: A top, K bottom"
+  },
+  {
+    "ref": "U5",
+    "value": "SN74HCT245N",
+    "symbol": "SN74HCT245N",
+    "pins": {
+      "20": [
+        375,
+        134
+      ],
+      "10": [
+        375,
+        221
+      ],
+      "1": [
+        355,
+        148
+      ],
+      "19": [
+        355,
+        162
+      ],
+      "2": [
+        355,
+        154
+      ],
+      "18": [
+        395,
+        154
+      ],
+      "3": [
+        355,
+        172
+      ],
+      "17": [
+        395,
+        172
+      ],
+      "4": [
+        355,
+        178
+      ],
+      "16": [
+        395,
+        178
+      ],
+      "5": [
+        355,
+        184
+      ],
+      "15": [
+        395,
+        184
+      ],
+      "6": [
+        355,
+        190
+      ],
+      "14": [
+        395,
+        190
+      ],
+      "7": [
+        355,
+        196
+      ],
+      "13": [
+        395,
+        196
+      ],
+      "8": [
+        355,
+        202
+      ],
+      "12": [
+        395,
+        202
+      ],
+      "9": [
+        355,
+        208
+      ],
+      "11": [
+        395,
+        208
+      ]
+    },
+    "description": "HCT TTL-compatible octal transceiver. DIR=5V fixes A to B, ~OE=GND enables outputs. A1=2 feeds B1=18; unused A inputs grounded, unused B outputs externally open. Pin electrical types model this hardwired A-to-B mode."
+  },
+  {
+    "ref": "R5",
+    "value": "1k",
+    "symbol": "R_H",
+    "pins": {
+      "1": [
+        301,
+        275
+      ],
+      "2": [
+        309,
+        275
+      ]
+    },
+    "description": "Resistor, horizontal"
+  },
+  {
+    "ref": "R6",
+    "value": "100k",
+    "symbol": "R_V",
+    "pins": {
+      "1": [
+        340,
+        278
+      ],
+      "2": [
+        340,
+        286
+      ]
+    },
+    "description": "Resistor, vertical"
+  },
+  {
+    "ref": "C7",
+    "value": "100n",
+    "symbol": "C_V",
+    "pins": {
+      "1": [
+        395,
+        104
+      ],
+      "2": [
+        395,
+        116
+      ]
+    },
+    "description": "Ceramic nonpolar capacitor"
+  },
+  {
+    "ref": "C8",
+    "value": "10uF / 10V",
+    "symbol": "CP_V",
+    "pins": {
+      "1": [
+        420,
+        104
+      ],
+      "2": [
+        420,
+        116
+      ]
+    },
+    "description": "Polarized capacitor: top positive"
+  },
+  {
+    "ref": "R7",
+    "value": "1k",
+    "symbol": "R_H",
+    "pins": {
+      "1": [
+        403,
+        154
+      ],
+      "2": [
+        411,
+        154
+      ]
+    },
+    "description": "Resistor, horizontal"
+  },
+  {
+    "ref": "Q1",
+    "value": "IRLZ44NPBF / G-D-S",
+    "symbol": "IRLZ44N",
+    "pins": {
+      "1": [
+        420,
+        260
+      ],
+      "2": [
+        435,
+        250
+      ],
+      "3": [
+        435,
+        270
+      ]
+    },
+    "description": "IRLZ44NPBF TO-220: face marked side, leads downward, 1=G, 2=D/tab, 3=S. 5 V gate via HCT245; not a direct 3.3 V gate design."
+  },
+  {
+    "ref": "R8",
+    "value": "330k G-S",
+    "symbol": "R_V",
+    "pins": {
+      "1": [
+        415,
+        276
+      ],
+      "2": [
+        415,
+        284
+      ]
+    },
+    "description": "Resistor, vertical"
+  },
+  {
+    "ref": "SW2",
+    "value": "HEAT ARM / >=5A DC",
+    "symbol": "SW_V",
+    "pins": {
+      "1": [
+        450,
+        169
+      ],
+      "2": [
+        450,
+        177
+      ]
+    },
+    "description": "SPST normally open"
+  },
+  {
+    "ref": "RH1",
+    "value": "NiCr: MEASURE cold R",
+    "symbol": "NiCr_Heater",
+    "pins": {
+      "1": [
+        435,
+        214
+      ],
+      "2": [
+        435,
+        234
+      ]
+    },
+    "description": "Actual nichrome element. Wire alloy/diameter/length and cold resistance of the purchased item are unverified. Measure before heating. For bring-up use one 10 ohm 10 W resistor instead."
+  },
+  {
+    "ref": "TP1",
+    "value": "VBAT",
+    "symbol": "TP",
+    "pins": {
+      "1": [
+        290,
+        40
+      ]
+    },
+    "description": "Measurement testpoint"
+  },
+  {
+    "ref": "TP2",
+    "value": "5V",
+    "symbol": "TP",
+    "pins": {
+      "1": [
+        290,
+        85
+      ]
+    },
+    "description": "Measurement testpoint"
+  },
+  {
+    "ref": "TP4",
+    "value": "GATE",
+    "symbol": "TP",
+    "pins": {
+      "1": [
+        415,
+        248
+      ]
+    },
+    "description": "Measurement testpoint"
+  },
+  {
+    "ref": "TP5",
+    "value": "DRAIN",
+    "symbol": "TP",
+    "pins": {
+      "1": [
+        435,
+        244
+      ]
+    },
+    "description": "Measurement testpoint"
+  },
+  {
+    "ref": "TP6",
+    "value": "GND",
+    "symbol": "TP",
+    "pins": {
+      "1": [
+        445,
+        290
+      ]
+    },
+    "description": "Measurement testpoint"
+  }
+]
