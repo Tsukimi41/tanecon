@@ -1,0 +1,48 @@
+PASS startup and settings never start outputs
+PASS all 15 nonempty device combinations
+PASS selection and explicit targets are separate
+PASS 100 percent constant GPIO and direction inversion
+PASS intermediate PWM and zero output
+PASS four independent deadlines
+PASS selective off during coast, wake and running
+PASS busy commands cannot extend deadline or alter settings
+PASS FS90R neutral then detach by default
+PASS FS90 detach and opt-in hold
+PASS persistent neutral excluded from next run
+PASS USB disconnect during coast, wake, and run
+PASS immediate bang and remainder discard
+PASS overlong lines, overflow, invalid arguments are atomic
+PASS bang works even while discarding an overlong line
+PASS CRLF and backspace
+PASS reverse alias mirrors configured servo and signs
+PASS millis rollover across prepare, run and servo detach
+PASS servo allocation failure leaves all outputs stopped
+PASS slow PIO allocation cannot trigger instant timeout
+PASS terminal backpressure cannot block stopping
+PASS disconnect clears partial commands
+PASS reset restores correct compiled servo defaults
+PASS: 23 scenarios, including all 15 device masks. Default=FS90R
+PASS startup and settings never start outputs
+PASS all 15 nonempty device combinations
+PASS selection and explicit targets are separate
+PASS 100 percent constant GPIO and direction inversion
+PASS intermediate PWM and zero output
+PASS four independent deadlines
+PASS selective off during coast, wake and running
+PASS busy commands cannot extend deadline or alter settings
+PASS FS90R neutral then detach by default
+PASS FS90 detach and opt-in hold
+PASS persistent neutral excluded from next run
+PASS USB disconnect during coast, wake, and run
+PASS immediate bang and remainder discard
+PASS overlong lines, overflow, invalid arguments are atomic
+PASS bang works even while discarding an overlong line
+PASS CRLF and backspace
+PASS reverse alias mirrors configured servo and signs
+PASS millis rollover across prepare, run and servo detach
+PASS servo allocation failure leaves all outputs stopped
+PASS slow PIO allocation cannot trigger instant timeout
+PASS terminal backpressure cannot block stopping
+PASS disconnect clears partial commands
+PASS reset restores correct compiled servo defaults
+PASS: 23 scenarios, including all 15 device masks. Default=FS90
