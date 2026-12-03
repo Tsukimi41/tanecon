@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-27",
+  "arduino_cli": "1.6.0",
+  "arduino_pico": "6.4.0",
+  "source_sha256": "eac1ff82301bc0374f1e0e1dd4930aa783de706eda804003957cbad7b3a1b3a1",
+  "pin_mapping": "7 constants matched to BBM_Stock_Only exported KiCad netlist; SLEEP shared",
+  "builds": {
+    "FS90R": {
+      "build": "PASS",
+      "fqbn": "rp2040:rp2040:rpipico2w",
+      "bytes": 669184,
+      "sha256": "75f7e8880c7e596d3794bf367fb43fbeb04d273895d5d14f987d2176102b23dd",
+      "uf2_family_ids": [
+        "0xe48bff57",
+        "0xe48bff59"
+      ],
+      "compiler_log": "Sketch uses 315316 bytes (7%) of program storage space. Maximum is 4186112 bytes.\nGlobal variables use 70628 bytes (13%) of dynamic memory, leaving 453660 bytes for local variables. Maximum is 524288 bytes.",
+      "extra_build_properties": ""
+    },
+    "FS90": {
+      "build": "PASS",
+      "fqbn": "rp2040:rp2040:rpipico2w",
+      "bytes": 668672,
+      "sha256": "b5e60e7d3b8a07d47aba15c053057823db7c1fc69e8dc325bbbfdedf951f407e",
+      "uf2_family_ids": [
+        "0xe48bff57",
+        "0xe48bff59"
+      ],
+      "compiler_log": "Sketch uses 315156 bytes (7%) of program storage space. Maximum is 4186112 bytes.\nGlobal variables use 70628 bytes (13%) of dynamic memory, leaving 453660 bytes for local variables. Maximum is 524288 bytes.",
+      "extra_build_properties": "compiler.cpp.extra_flags=-DBBM_SERVO_CONTINUOUS=0"
+    }
+  },
+  "host_tests": {
+    "FS90R": "PASS",
+    "FS90": "PASS",
+    "checks": [
+      "boot idle",
+      "all-start after 100 ms",
+      "PWM and DIR levels",
+      "busy command does not extend deadline",
+      "3 s auto-stop",
+      "manual stop",
+      "reverse",
+      "cancel pending start",
+      "USB disconnect while waiting/running",
+      "no automatic restart on reconnect",
+      "neutral trim bounds",
+      "millis wraparound",
+      "servo attach failure"
+    ]
+  },
+  "hardware_tested": false,
+  "supply_voltage_monitored": false,
+  "servo_power_can_be_cut_by_code": false
+}
