@@ -1,0 +1,39 @@
+﻿Reference,Value,Symbol,Notes
+BT1,6 x AA alkaline / nominal 9 V,Battery6AA,"Six alkaline AA cells in series, 9 V nominal. Pack positive is fused."
+F1,3 A DC + holder,Fuse_H,Inline DC fuse
+SW1,MAIN / >=3 A DC,SW_H,SPST normally open
+U4,D36V50F5,D36V50F5,"Use labelled pads of the assembled #4091, not pin numbers. EN internally pulled up; PG and VRP unused."
+C1,100uF / 25V,CP_V,Polarized capacitor: top positive
+C2,1000uF / 10V,CP_V,Polarized capacitor: top positive
+U1,Pico2W,Pico2W,Actual Pico 2 W 40-header-pin numbering. VBUS is externally unconnected. USB power circuit is inside the module.
+JP1,OPEN: USB / FIT: battery,JP_V,Removable power jumper. OPEN by default; fit only for battery-powered Pico.
+D1,1N5822,Schottky_V,"Schottky diode: A top, K bottom"
+TP3,3V3,TP,Measurement testpoint
+U2,DRV8874_Carrier,DRV8874_Carrier,"Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+M1,#3202 / 12V HP / no encoder,Pololu3202,"Pololu #3202, 9.68:1 25D HP 12 V, no encoder. This BBM supplies raw 6AA voltage, not regulated 12 V."
+C3,100n,C_V,Ceramic nonpolar capacitor
+R1,10k,R_V,"Resistor, vertical"
+C5,470uF / 25V,CP_V,Polarized capacitor: top positive
+U3,DRV8874_Carrier,DRV8874_Carrier,"Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+M2,#3202 / 12V HP / no encoder,Pololu3202,"Pololu #3202, 9.68:1 25D HP 12 V, no encoder. This BBM supplies raw 6AA voltage, not regulated 12 V."
+C4,100n,C_V,Ceramic nonpolar capacitor
+R2,10k,R_V,"Resistor, vertical"
+C6,470uF / 25V,CP_V,Polarized capacitor: top positive
+R3,100k,R_V,"Resistor, vertical"
+R4,1k,R_H,"Resistor, horizontal"
+D2,LED / GP7,LED_V,"Red indicator LED: A top, K bottom"
+U5,SN74HCT245N,SN74HCT245N,"HCT TTL-compatible octal transceiver. DIR=5V fixes A to B, ~OE=GND enables outputs. A1=2 feeds B1=18; unused A inputs grounded, unused B outputs externally open. Pin electrical types model this hardwired A-to-B mode."
+R5,1k,R_H,"Resistor, horizontal"
+R6,100k,R_V,"Resistor, vertical"
+C7,100n,C_V,Ceramic nonpolar capacitor
+C8,10uF / 10V,CP_V,Polarized capacitor: top positive
+R7,1k,R_H,"Resistor, horizontal"
+Q1,IRLZ44NPBF / G-D-S,IRLZ44N,"IRLZ44NPBF TO-220: face marked side, leads downward, 1=G, 2=D/tab, 3=S. 5 V gate via HCT245; not a direct 3.3 V gate design."
+R8,330k G-S,R_V,"Resistor, vertical"
+SW2,HEAT ARM / >=5A DC,SW_V,SPST normally open
+RH1,NiCr: MEASURE cold R,NiCr_Heater,Actual nichrome element. Wire alloy/diameter/length and cold resistance of the purchased item are unverified. Measure before heating. For bring-up use one 10 ohm 10 W resistor instead.
+TP1,VBAT,TP,Measurement testpoint
+TP2,5V,TP,Measurement testpoint
+TP4,GATE,TP,Measurement testpoint
+TP5,DRAIN,TP,Measurement testpoint
+TP6,GND,TP,Measurement testpoint
