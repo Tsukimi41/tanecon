@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1800" viewBox="0 0 2400 1800"><rect width="2400" height="1800" fill="white"/><style>text{font-family:"Noto Sans CJK JP",sans-serif;fill:#172436;font-size:23px} .wire{fill:none;stroke:#15704c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.sym{fill:white;stroke:#8d2938;stroke-width:3}.note{font-size:21px;fill:#46576a}.small{font-size:19px}.net{font-size:22px;fill:#15704c;font-weight:600}.title{font-size:39px;font-weight:700}.head{font-size:26px;font-weight:700;fill:#213e5e}</style>
+<text x="70" y="76" class="title" text-anchor="start">BBM 同時動作試験用 回路図</text>
+<text x="70" y="119" class="note" text-anchor="start">Pico 2 W（USB給電）／ DRV8874 ×2 ／ MG92B ／ ニクロム線 ／ 単3アルカリ ×4</text>
+<text x="2320" y="76" class="note" text-anchor="end">Rev. A  |  2026-11-23</text>
+<rect x="70" y="160" width="2260" height="310" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="90" y="197" class="head" text-anchor="start">① 電源・配電（各負荷は並列接続）</text>
+<polyline class="wire" points="155,370 155,330"/>
+<line x1="143" y1="330" x2="167" y2="330" stroke="#8d2938" stroke-width="3"/>
+<line x1="132" y1="321" x2="178" y2="321" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="155,321 155,309"/>
+<line x1="143" y1="309" x2="167" y2="309" stroke="#8d2938" stroke-width="3"/>
+<line x1="132" y1="300" x2="178" y2="300" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="155,300 155,288"/>
+<line x1="143" y1="288" x2="167" y2="288" stroke="#8d2938" stroke-width="3"/>
+<line x1="132" y1="279" x2="178" y2="279" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="155,279 155,267"/>
+<line x1="143" y1="267" x2="167" y2="267" stroke="#8d2938" stroke-width="3"/>
+<line x1="132" y1="258" x2="178" y2="258" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="155,258 155,250 300,250"/>
+<text x="185" y="285" class="" text-anchor="start">BT1</text>
+<text x="185" y="322" class="" text-anchor="start">単3アルカリ 4本直列</text>
+<text x="185" y="356" class="note" text-anchor="start">公称 6 V</text>
+<text x="183" y="250" class="" text-anchor="start">+</text>
+<polyline class="wire" points="155,370 155,382"/>
+<line x1="135" y1="382" x2="175" y2="382" stroke="#15704c" stroke-width="3"/>
+<line x1="142" y1="391" x2="168" y2="391" stroke="#15704c" stroke-width="3"/>
+<line x1="149" y1="400" x2="161" y2="400" stroke="#15704c" stroke-width="3"/>
+<polyline class="wire" points="300,250 350,250"/>
+<rect class="sym" x="350" y="239" width="80" height="22"/>
+<line x1="358" y1="250" x2="422" y2="250" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="430,250 525,250"/>
+<text x="390" y="224" class="" text-anchor="middle">F1  3 A</text>
+<circle class="sym" cx="525" cy="250" r="5"/><circle class="sym" cx="610" cy="250" r="5"/>
+<line x1="530" y1="245" x2="597" y2="219" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="610,250 825,250"/>
+<text x="566" y="310" class="" text-anchor="middle">SW1 主電源</text>
+<circle cx="825" cy="250" r="5" fill="#15704c"/>
+<polyline class="wire" points="825,250 825,350"/>
+<text x="825" y="340" class="net" text-anchor="start">VBAT：サーボ・ヒータへ</text>
+<polyline class="wire" points="825,250 1135,250"/>
+<polygon class="sym" points="1135,229 1135,271 1175,250"/>
+<line x1="1175" y1="226" x2="1175" y2="274" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="1175,250 1450,250"/>
+<text x="1400" y="240" class="net" text-anchor="start">VMOTOR</text>
+<text x="1155" y="213" class="" text-anchor="middle">D1  1N5408</text>
+<text x="1100" y="306" class="small" text-anchor="start">A</text>
+<text x="1186" y="306" class="small" text-anchor="start">K</text>
+<text x="1500" y="267" class="" text-anchor="start">→ 左右DRV8874のVINへ</text>
+<text x="1020" y="365" class="note" text-anchor="start">D1：新品電池の電圧を下げるための直列ダイオード。電圧を安定化する部品ではない。</text>
+<text x="1020" y="404" class="note" text-anchor="start">動作中の目安：VMOTOR 4.5～6.0 V ／ サーボ端子 5.0～6.6 V</text>
+<rect x="70" y="510" width="650" height="820" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="90" y="547" class="head" text-anchor="start">② Pico 2 W：USBで給電</text>
+<rect class="sym" x="220" y="625" width="285" height="510"/>
+<text x="362" y="668" class="" text-anchor="middle">U1</text>
+<text x="362" y="706" class="" text-anchor="middle">Raspberry Pi</text>
+<text x="362" y="741" class="" text-anchor="middle">Pico 2 W</text>
+<polyline class="wire" points="110,800 220,800"/>
+<rect class="sym" x="110" y="778" width="55" height="44"/>
+<text x="115" y="852" class="note" text-anchor="start">USBケーブル</text>
+<text x="115" y="884" class="note" text-anchor="start">PC / USB電源</text>
+<text x="490" y="792" class="small" text-anchor="end">3V3</text>
+<polyline class="wire" points="505,785 660,785"/>
+<text x="515" y="773" class="small" text-anchor="start">36</text>
+<text x="565" y="775" class="net" text-anchor="start">3V3</text>
+<text x="490" y="837" class="small" text-anchor="end">GP2</text>
+<polyline class="wire" points="505,830 660,830"/>
+<text x="515" y="818" class="small" text-anchor="start">4</text>
+<text x="565" y="820" class="net" text-anchor="start">L_EN</text>
+<text x="490" y="882" class="small" text-anchor="end">GP3</text>
+<polyline class="wire" points="505,875 660,875"/>
+<text x="515" y="863" class="small" text-anchor="start">5</text>
+<text x="565" y="865" class="net" text-anchor="start">L_PH</text>
+<text x="490" y="927" class="small" text-anchor="end">GP4</text>
+<polyline class="wire" points="505,920 660,920"/>
+<text x="515" y="908" class="small" text-anchor="start">6</text>
+<text x="565" y="910" class="net" text-anchor="start">R_EN</text>
+<text x="490" y="972" class="small" text-anchor="end">GP5</text>
+<polyline class="wire" points="505,965 660,965"/>
+<text x="515" y="953" class="small" text-anchor="start">7</text>
+<text x="565" y="955" class="net" text-anchor="start">R_PH</text>
+<text x="490" y="1017" class="small" text-anchor="end">GP8</text>
+<polyline class="wire" points="505,1010 660,1010"/>
+<text x="515" y="998" class="small" text-anchor="start">11</text>
+<text x="565" y="1000" class="net" text-anchor="start">SERVO_PWM</text>
+<text x="490" y="1062" class="small" text-anchor="end">GP9</text>
+<polyline class="wire" points="505,1055 660,1055"/>
+<text x="515" y="1043" class="small" text-anchor="start">12</text>
+<text x="565" y="1045" class="net" text-anchor="start">HEAT_EN</text>
+<polyline class="wire" points="360,1135 360,1185"/>
+<polyline class="wire" points="360,1185 360,1197"/>
+<line x1="340" y1="1197" x2="380" y2="1197" stroke="#15704c" stroke-width="3"/>
+<line x1="347" y1="1206" x2="373" y2="1206" stroke="#15704c" stroke-width="3"/>
+<line x1="354" y1="1215" x2="366" y2="1215" stroke="#15704c" stroke-width="3"/>
+<text x="380" y="1170" class="small" text-anchor="start">GND：物理38番</text>
+<text x="100" y="1250" class="note" text-anchor="start">数字はPicoの物理ピン番号。未使用ピンは省略。</text>
+<text x="100" y="1290" class="note" text-anchor="start">電池＋は VSYS / VBUS / 3V3 へ接続しない。</text>
+<rect x="770" y="510" width="790" height="380" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="790" y="547" class="head" text-anchor="start">③ 左モータ駆動：Pololu #4035</text>
+<rect class="sym" x="940" y="602" width="270" height="220"/>
+<text x="1075" y="635" class="" text-anchor="middle">U2  DRV8874</text>
+<polyline class="wire" points="1070,602 1070,577"/>
+<path d="M1060,587 L1070,577 L1080,587" class="wire"/>
+<text x="1070" y="565" class="net" text-anchor="middle">VMOTOR</text>
+<text x="1080" y="663" class="small" text-anchor="start">VIN</text>
+<text x="952" y="679" class="small" text-anchor="start">SLEEP</text>
+<polyline class="wire" points="940,672 840,672"/>
+<text x="840" y="662" class="net" text-anchor="start">3V3</text>
+<text x="952" y="724" class="small" text-anchor="start">PMODE</text>
+<polyline class="wire" points="940,717 840,717"/>
+<text x="840" y="707" class="net" text-anchor="start">GND</text>
+<text x="952" y="769" class="small" text-anchor="start">EN/IN1</text>
+<polyline class="wire" points="940,762 840,762"/>
+<text x="840" y="752" class="net" text-anchor="start">L_EN</text>
+<text x="952" y="809" class="small" text-anchor="start">PH/IN2</text>
+<polyline class="wire" points="940,802 840,802"/>
+<text x="840" y="792" class="net" text-anchor="start">L_PH</text>
+<polyline class="wire" points="1070,822 1070,834"/>
+<line x1="1050" y1="834" x2="1090" y2="834" stroke="#15704c" stroke-width="3"/>
+<line x1="1057" y1="843" x2="1083" y2="843" stroke="#15704c" stroke-width="3"/>
+<line x1="1064" y1="852" x2="1076" y2="852" stroke="#15704c" stroke-width="3"/>
+<text x="1098" y="820" class="small" text-anchor="start">GND</text>
+<text x="1197" y="677" class="small" text-anchor="end">OUT1</text>
+<text x="1197" y="757" class="small" text-anchor="end">OUT2</text>
+<polyline class="wire" points="1210,687 1370,687 1370,697"/>
+<polyline class="wire" points="1210,767 1370,767 1370,757"/>
+<circle class="sym" cx="1370" cy="727.0" r="30"/>
+<text x="1370" y="735.0" class="" text-anchor="middle">M</text>
+<text x="1370" y="815" class="" text-anchor="middle">M1</text>
+<polyline class="wire" points="1460,642 1460,617"/>
+<path d="M1450,627 L1460,617 L1470,627" class="wire"/>
+<text x="1460" y="605" class="net" text-anchor="middle">VMOTOR</text>
+<polyline class="wire" points="1460,642 1460,678"/>
+<line x1="1438" y1="678" x2="1482" y2="678" stroke="#8d2938" stroke-width="3"/>
+<line x1="1438" y1="693" x2="1482" y2="693" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="1460,693 1460,725"/>
+<text x="1421" y="671" class="" text-anchor="start">+</text>
+<text x="1494" y="676" class="" text-anchor="start">C1</text>
+<text x="1460" y="783" class="small" text-anchor="middle">470 µF</text>
+<text x="1460" y="810" class="small" text-anchor="middle">10 V</text>
+<polyline class="wire" points="1460,725 1460,737"/>
+<line x1="1440" y1="737" x2="1480" y2="737" stroke="#15704c" stroke-width="3"/>
+<line x1="1447" y1="746" x2="1473" y2="746" stroke="#15704c" stroke-width="3"/>
+<line x1="1454" y1="755" x2="1466" y2="755" stroke="#15704c" stroke-width="3"/>
+<text x="795" y="880" class="small" text-anchor="start">VREF・CS・IMODE・FAULT：外部接続なし（基板標準設定）</text>
+<rect x="770" y="930" width="790" height="380" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="790" y="967" class="head" text-anchor="start">④ 右モータ駆動：Pololu #4035</text>
+<rect class="sym" x="940" y="1022" width="270" height="220"/>
+<text x="1075" y="1055" class="" text-anchor="middle">U3  DRV8874</text>
+<polyline class="wire" points="1070,1022 1070,997"/>
+<path d="M1060,1007 L1070,997 L1080,1007" class="wire"/>
+<text x="1070" y="985" class="net" text-anchor="middle">VMOTOR</text>
+<text x="1080" y="1083" class="small" text-anchor="start">VIN</text>
+<text x="952" y="1099" class="small" text-anchor="start">SLEEP</text>
+<polyline class="wire" points="940,1092 840,1092"/>
+<text x="840" y="1082" class="net" text-anchor="start">3V3</text>
+<text x="952" y="1144" class="small" text-anchor="start">PMODE</text>
+<polyline class="wire" points="940,1137 840,1137"/>
+<text x="840" y="1127" class="net" text-anchor="start">GND</text>
+<text x="952" y="1189" class="small" text-anchor="start">EN/IN1</text>
+<polyline class="wire" points="940,1182 840,1182"/>
+<text x="840" y="1172" class="net" text-anchor="start">R_EN</text>
+<text x="952" y="1229" class="small" text-anchor="start">PH/IN2</text>
+<polyline class="wire" points="940,1222 840,1222"/>
+<text x="840" y="1212" class="net" text-anchor="start">R_PH</text>
+<polyline class="wire" points="1070,1242 1070,1254"/>
+<line x1="1050" y1="1254" x2="1090" y2="1254" stroke="#15704c" stroke-width="3"/>
+<line x1="1057" y1="1263" x2="1083" y2="1263" stroke="#15704c" stroke-width="3"/>
+<line x1="1064" y1="1272" x2="1076" y2="1272" stroke="#15704c" stroke-width="3"/>
+<text x="1098" y="1240" class="small" text-anchor="start">GND</text>
+<text x="1197" y="1097" class="small" text-anchor="end">OUT1</text>
+<text x="1197" y="1177" class="small" text-anchor="end">OUT2</text>
+<polyline class="wire" points="1210,1107 1370,1107 1370,1117"/>
+<polyline class="wire" points="1210,1187 1370,1187 1370,1177"/>
+<circle class="sym" cx="1370" cy="1147.0" r="30"/>
+<text x="1370" y="1155.0" class="" text-anchor="middle">M</text>
+<text x="1370" y="1235" class="" text-anchor="middle">M2</text>
+<polyline class="wire" points="1460,1062 1460,1037"/>
+<path d="M1450,1047 L1460,1037 L1470,1047" class="wire"/>
+<text x="1460" y="1025" class="net" text-anchor="middle">VMOTOR</text>
+<polyline class="wire" points="1460,1062 1460,1098"/>
+<line x1="1438" y1="1098" x2="1482" y2="1098" stroke="#8d2938" stroke-width="3"/>
+<line x1="1438" y1="1113" x2="1482" y2="1113" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="1460,1113 1460,1145"/>
+<text x="1421" y="1091" class="" text-anchor="start">+</text>
+<text x="1494" y="1096" class="" text-anchor="start">C2</text>
+<text x="1460" y="1203" class="small" text-anchor="middle">470 µF</text>
+<text x="1460" y="1230" class="small" text-anchor="middle">10 V</text>
+<polyline class="wire" points="1460,1145 1460,1157"/>
+<line x1="1440" y1="1157" x2="1480" y2="1157" stroke="#15704c" stroke-width="3"/>
+<line x1="1447" y1="1166" x2="1473" y2="1166" stroke="#15704c" stroke-width="3"/>
+<line x1="1454" y1="1175" x2="1466" y2="1175" stroke="#15704c" stroke-width="3"/>
+<text x="795" y="1300" class="small" text-anchor="start">VREF・CS・IMODE・FAULT：外部接続なし（基板標準設定）</text>
+<rect x="1610" y="510" width="720" height="380" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="1630" y="547" class="head" text-anchor="start">⑤ サーボ：MG92B</text>
+<rect class="sym" x="2150" y="680" width="130" height="145"/>
+<text x="2215" y="718" class="" text-anchor="middle">SV1</text>
+<text x="2215" y="755" class="" text-anchor="middle">MG92B</text>
+<polyline class="wire" points="2070,625 2070,600"/>
+<path d="M2060,610 L2070,600 L2080,610" class="wire"/>
+<text x="2070" y="588" class="net" text-anchor="middle">VBAT</text>
+<polyline class="wire" points="2070,625 2070,690 2150,690"/>
+<text x="2140" y="675" class="small" text-anchor="end">赤：＋</text>
+<polyline class="wire" points="2150,770 1925,770"/>
+<polyline class="wire" points="1815,770 1835,770"/>
+<rect class="sym" x="1835" y="759" width="70" height="22"/>
+<polyline class="wire" points="1905,770 1925,770"/>
+<text x="1870" y="735" class="" text-anchor="middle">R1</text>
+<text x="1870" y="815" class="" text-anchor="middle">1 kΩ</text>
+<polyline class="wire" points="1815,770 1675,770"/>
+<text x="1675" y="760" class="net" text-anchor="start">SERVO_PWM</text>
+<text x="2140" y="755" class="small" text-anchor="end">橙/黄：信号</text>
+<polyline class="wire" points="2150,800 2070,800 2070,830"/>
+<polyline class="wire" points="2070,830 2070,842"/>
+<line x1="2050" y1="842" x2="2090" y2="842" stroke="#15704c" stroke-width="3"/>
+<line x1="2057" y1="851" x2="2083" y2="851" stroke="#15704c" stroke-width="3"/>
+<line x1="2064" y1="860" x2="2076" y2="860" stroke="#15704c" stroke-width="3"/>
+<text x="2140" y="794" class="small" text-anchor="end">茶/黒：GND</text>
+<polyline class="wire" points="1810,610 1810,585"/>
+<path d="M1800,595 L1810,585 L1820,595" class="wire"/>
+<text x="1810" y="573" class="net" text-anchor="middle">VBAT</text>
+<polyline class="wire" points="1810,610 1810,646"/>
+<line x1="1788" y1="646" x2="1832" y2="646" stroke="#8d2938" stroke-width="3"/>
+<line x1="1788" y1="661" x2="1832" y2="661" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="1810,661 1810,693"/>
+<text x="1771" y="639" class="" text-anchor="start">+</text>
+<text x="1844" y="644" class="" text-anchor="start">C3</text>
+<text x="1844" y="674" class="small" text-anchor="start">1000 µF / 10 V</text>
+<polyline class="wire" points="1810,693 1810,705"/>
+<line x1="1790" y1="705" x2="1830" y2="705" stroke="#15704c" stroke-width="3"/>
+<line x1="1797" y1="714" x2="1823" y2="714" stroke="#15704c" stroke-width="3"/>
+<line x1="1804" y1="723" x2="1816" y2="723" stroke="#15704c" stroke-width="3"/>
+<text x="1635" y="869" class="small" text-anchor="start">信号入力：3.3 Vでの応答を実機確認。</text>
+<rect x="1610" y="930" width="720" height="730" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="1630" y="967" class="head" text-anchor="start">⑥ 熱切断：モータ・サーボと同時通電可能</text>
+<polyline class="wire" points="2140,1025 2140,1000"/>
+<path d="M2130,1010 L2140,1000 L2150,1010" class="wire"/>
+<text x="2140" y="988" class="net" text-anchor="middle">VBAT</text>
+<polyline class="wire" points="2140,1025 2140,1050"/>
+<circle class="sym" cx="2140" cy="1050" r="5"/><circle class="sym" cx="2140" cy="1120" r="5"/>
+<line x1="2170" y1="1050" x2="2170" y2="1120" stroke="#8d2938" stroke-width="3"/>
+<line x1="2170" y1="1085" x2="2200" y2="1085" stroke="#8d2938" stroke-width="3"/>
+<line x1="2200" y1="1075" x2="2200" y2="1095" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="2140,1120 2140,1180"/>
+<text x="1660" y="1062" class="" text-anchor="start">SW2 押している間だけON</text>
+<text x="1660" y="1099" class="note" text-anchor="start">DC 3 A以上</text>
+<polyline class="wire" points="2140,1180 2140,1200"/>
+<rect class="sym" x="2129" y="1200" width="22" height="64"/>
+<polyline class="wire" points="2140,1264 2140,1284"/>
+<text x="2163" y="1227" class="" text-anchor="start">H1</text>
+<text x="2163" y="1256" class="" text-anchor="start">NiCr80</text>
+<polyline class="wire" points="2140,1284 2140,1350"/>
+<text x="1660" y="1188" class="note" text-anchor="start">ニクロム線：試験開始寸法</text>
+<text x="1660" y="1228" class="note" text-anchor="start">φ0.20 mm × 有効長80 mm</text>
+<text x="1660" y="1268" class="note" text-anchor="start">約2.78 Ω（20 ℃の計算値）</text>
+<line x1="2085" y1="1370" x2="2085" y2="1450" stroke="#8d2938" stroke-width="3"/>
+<line x1="2110" y1="1365" x2="2110" y2="1388" stroke="#8d2938" stroke-width="3"/>
+<line x1="2110" y1="1400" x2="2110" y2="1420" stroke="#8d2938" stroke-width="3"/>
+<line x1="2110" y1="1432" x2="2110" y2="1455" stroke="#8d2938" stroke-width="3"/>
+<polyline class="wire" points="2140,1350 2140,1375 2110,1375"/>
+<polyline class="wire" points="2110,1445 2140,1445 2140,1500"/>
+<line x1="2110" y1="1410" x2="2140" y2="1410" stroke="#8d2938" stroke-width="3"/>
+<line x1="2140" y1="1410" x2="2140" y2="1445" stroke="#8d2938" stroke-width="3"/>
+<polygon points="2129,1404 2129,1416 2115,1410" fill="#8d2938"/>
+<polyline class="wire" points="2140,1375 2200,1375 2200,1395"/>
+<polyline class="wire" points="2200,1435 2200,1445 2140,1445"/>
+<polygon class="sym" points="2188,1435 2212,1435 2200,1406"/>
+<line x1="2185" y1="1404" x2="2215" y2="1404" stroke="#8d2938" stroke-width="3"/>
+<circle cx="2140" cy="1375" r="5" fill="#15704c"/>
+<circle cx="2140" cy="1445" r="5" fill="#15704c"/>
+<polyline class="wire" points="2030,1410 2085,1410"/>
+<polyline class="wire" points="1835,1410 1855,1410"/>
+<rect class="sym" x="1855" y="1399" width="70" height="22"/>
+<polyline class="wire" points="1925,1410 1945,1410"/>
+<text x="1890" y="1375" class="" text-anchor="middle">R2</text>
+<text x="1890" y="1455" class="" text-anchor="middle">100 Ω</text>
+<polyline class="wire" points="1945,1410 2030,1410"/>
+<polyline class="wire" points="1835,1410 1675,1410"/>
+<text x="1675" y="1400" class="net" text-anchor="start">HEAT_EN</text>
+<circle cx="2020" cy="1410" r="5" fill="#15704c"/>
+<polyline class="wire" points="2020,1410 2020,1458"/>
+<polyline class="wire" points="2020,1458 2020,1478"/>
+<rect class="sym" x="2009" y="1478" width="22" height="64"/>
+<polyline class="wire" points="2020,1542 2020,1562"/>
+<text x="2043" y="1505" class="" text-anchor="start">R3</text>
+<text x="2043" y="1534" class="" text-anchor="start">100 kΩ</text>
+<polyline class="wire" points="2020,1562 2020,1574"/>
+<line x1="2000" y1="1574" x2="2040" y2="1574" stroke="#15704c" stroke-width="3"/>
+<line x1="2007" y1="1583" x2="2033" y2="1583" stroke="#15704c" stroke-width="3"/>
+<line x1="2014" y1="1592" x2="2026" y2="1592" stroke="#15704c" stroke-width="3"/>
+<polyline class="wire" points="2140,1500 2140,1512"/>
+<line x1="2120" y1="1512" x2="2160" y2="1512" stroke="#15704c" stroke-width="3"/>
+<line x1="2127" y1="1521" x2="2153" y2="1521" stroke="#15704c" stroke-width="3"/>
+<line x1="2134" y1="1530" x2="2146" y2="1530" stroke="#15704c" stroke-width="3"/>
+<text x="2230" y="1360" class="small" text-anchor="start">Q1</text>
+<text x="2230" y="1394" class="small" text-anchor="start">IRLML6344</text>
+<text x="2230" y="1428" class="small" text-anchor="start">N-MOS</text>
+<text x="2153" y="1346" class="small" text-anchor="start">D</text>
+<text x="2065" y="1391" class="small" text-anchor="start">G</text>
+<text x="2153" y="1490" class="small" text-anchor="start">S</text>
+<text x="1640" y="1630" class="small" text-anchor="start">SW2を離すと、ソフトの状態に関係なくヒータを遮断。</text>
+<rect x="70" y="1370" width="1490" height="290" rx="9" fill="none" stroke="#d6dfe7" stroke-width="2"/>
+<text x="90" y="1407" class="head" text-anchor="start">配線上の約束・試験条件</text>
+<text x="95" y="1438" class="note" text-anchor="start">・同じ名前のラベルは接続する。GND記号はすべて共通（電池マイナスへ）。</text>
+<text x="95" y="1484" class="note" text-anchor="start">・電池、モータ、ニクロム線の電流経路は端子台・短い電線で配線する。</text>
+<text x="95" y="1530" class="note" text-anchor="start">・ブレッドボードには制御信号を配線する。大電流を電源レールへ流さない。</text>
+<text x="95" y="1576" class="note" text-anchor="start">・最初は車輪を浮かせる。ニクロム線は耐熱支持し、通電は短時間から。</text>
+<text x="95" y="1622" class="note" text-anchor="start">・単3アルカリ4本で同時動作が成立するかは、負荷中の電圧を測って判断する。</text>
+<line x1="70" y1="1697" x2="2330" y2="1697" stroke="#b8c6d3" stroke-width="2"/>
+<text x="70" y="1738" class="note" text-anchor="start">BBM評価用・実機未検証。6 mmナイロンロープの切断可否と切断時間は、接触機構を含めて実測する。</text>
+<text x="2330" y="1772" class="small" text-anchor="end">C1～C3：電解コンデンサ。＋極性を守る。</text>
+</svg>
