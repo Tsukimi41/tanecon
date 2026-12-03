@@ -1,0 +1,19 @@
+﻿Reference,Value,Symbol,Notes
+BT1,3 x AA alkaline in SERIES,Battery3AA,"Three 1.5 V alkaline AA cells in SERIES. Nominal 4.5 V, unregulated."
+U1,Pico2W,Pico2W,USB-powered Pico 2 W. Prebuilt module contains its internal USB power circuit. Do not connect battery to VBUS or VSYS.
+U2,DRV8874_Carrier,DRV8874_Carrier,"Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+R1,4k7,R_H,"Resistor, horizontal"
+M1,FM90 (2 wires),FM90,FEETECH FM90 two-wire brushed DC gearmotor
+C1,100n (optional),C_V,Ceramic nonpolar capacitor
+U3,DRV8874_Carrier,DRV8874_Carrier,"Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+R2,4k7,R_H,"Resistor, horizontal"
+M2,FM90 (2 wires),FM90,FEETECH FM90 two-wire brushed DC gearmotor
+C2,100n (optional),C_V,Ceramic nonpolar capacitor
+R3,100k,R_V,"Resistor, vertical"
+C3,100uF / >=10V,CP_V,Polarized capacitor: top positive
+C4,100uF / >=10V,CP_V,Polarized capacitor: top positive
+A1,FS90_SERVO,FS90_SERVO,FS90R preferred: documented 3.3 V signal compatibility. FS90 uses same wiring but check signal acceptance.
+R4,1k,R_H,"Resistor, horizontal"
+C5,100-470uF / >=10V,CP_V,Polarized capacitor: top positive
+R5,1k,R_H,"Resistor, horizontal"
+D1,LED,LED_H,Indicator only. No heater current is tested.
