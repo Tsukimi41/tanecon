@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "kicad_version": "9.0.2",
+  "wired_nets": 17,
+  "intentional_nc_pins": 33,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "hardware_tested": false,
+  "operation_guaranteed": false,
+  "voltage_limitation": "3 AA alkaline nominal 4.5 V: below servo/FM90 specified range, marginal for DRV8874. No simultaneous-motion guarantee."
+}
