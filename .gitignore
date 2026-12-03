@@ -1,0 +1,18 @@
+# Local IDE state and generated build products
+*.kicad_prl
+*.lck
+*-backups/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+build/
+.build/
+*.elf
+*.o
+*.a
+*.map
