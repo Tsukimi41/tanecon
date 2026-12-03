@@ -1,0 +1,51 @@
+﻿Reference,Value,Symbol,Notes
+BT1,6xAA alkaline / 9V nominal,Battery6AA,"Six AA cells in series, alkaline preferred"
+F1,3A DC fuse,Fuse_H,Inline DC fuse
+SW1,MAIN POWER,SW_H,SPST normally open
+U2,D36V50F5,D36V50F5,"Prebuilt Pololu D36V50F5 regulator, use labelled pads; EN internally pulled up"
+C1,100uF / 16V,CP_V,Polarized capacitor: top positive
+C2,1000uF / 10V,CP_V,Polarized capacitor: top positive
+U1,Pico2W,Pico2W,"Pico 2 W module: actual 40-pin numbering, logical drawing layout"
+D1,SS34,Schottky_V,"Schottky diode: A top, K bottom"
+U3,DRV8874_Carrier,DRV8874_Carrier,"Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+R1,4k7,R_H,"Resistor, horizontal"
+TP3,CS ~1.1V/A,TP,Measurement testpoint
+M1,FM90 2-wire,FM90,FEETECH FM90 two-wire brushed DC gearmotor
+C3,100n,C_V,Ceramic nonpolar capacitor
+C5,470uF / 10V,CP_V,Polarized capacitor: top positive
+R3,10k,R_V,"Resistor, vertical"
+R5,10k,R_V,"Resistor, vertical"
+U4,DRV8874_Carrier,DRV8874_Carrier,"Pololu carrier, not bare TI IC. Pin numbers are carrier pad names."
+R2,4k7,R_H,"Resistor, horizontal"
+TP4,CS ~1.1V/A,TP,Measurement testpoint
+M2,FM90 2-wire,FM90,FEETECH FM90 two-wire brushed DC gearmotor
+C4,100n,C_V,Ceramic nonpolar capacitor
+C6,470uF / 10V,CP_V,Polarized capacitor: top positive
+R4,10k,R_V,"Resistor, vertical"
+R6,10k,R_V,"Resistor, vertical"
+R7,100k,R_V,"Resistor, vertical"
+U5,SN74AHCT125N,SN74AHCT125N,"Full DIP-14 pinout, AHCT TTL-compatible inputs, two unused channels disabled"
+R8,100k,R_V,"Resistor, vertical"
+R9,100k,R_V,"Resistor, vertical"
+C7,100n,C_V,Ceramic nonpolar capacitor
+C8,10uF / 10V,CP_V,Polarized capacitor: top positive
+R10,1k,R_H,"Resistor, horizontal"
+A1,FS90_SERVO,FS90_SERVO,One servo connector: FS90R continuous or FS90 positional; not both
+C9,470uF / 10V,CP_V,Polarized capacitor: top positive
+Q1,IRLZ44N / TO-220,IRLZ44N,"Infineon IRLZ44N TO-220: 1 G, 2 D/tab, 3 S"
+R11,1k,R_H,"Resistor, horizontal"
+R12,100k G-S,R_V,"Resistor, vertical"
+SW2,DUMMY ARM,SW_V,SPST normally open
+R13,1k,R_V,"Resistor, vertical"
+D2,RED / COMMAND,LED_V,"Red indicator LED: A top, K bottom"
+SW3,LOAD A,SW_V,SPST normally open
+R14,10R / 10W,R_V,"Resistor, vertical"
+SW6,LOAD B,SW_V,SPST normally open
+R15,10R / 10W,R_V,"Resistor, vertical"
+TP5,DUMMY_DRAIN,TP,Measurement testpoint
+R16,10k,R_V,"Resistor, vertical"
+SW5,TEST / active LOW,Button_V,Momentary normally open button
+R17,10k,R_V,"Resistor, vertical"
+SW4,RESET,Button_V,Momentary normally open button
+TP1,5V TEST,TP,Measurement testpoint
+TP2,GND TEST,TP,Measurement testpoint
