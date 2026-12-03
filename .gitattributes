@@ -1,0 +1,7 @@
+# Preserve original bytes, including historical CRLF files and checksums.
+* -text
+*.pdf binary
+*.png binary
+*.uf2 binary
+*.zip binary
+*.xlsx binary
