@@ -1,0 +1,9 @@
+{
+  "kicad_version": "9.0.2",
+  "verified_wired_nets": 35,
+  "explicit_unused_pins": 28,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "status": "PASS",
+  "hardware_tested": false
+}
